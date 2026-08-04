@@ -1,7 +1,11 @@
 # 🍽️ ServeFlow
 
 <p align="center">
-  <img src="https://serveflow.pro/branding/serveflow_horizontal.png" alt="ServeFlow Logo" width="140"/>
+  <img
+    src="https://serveflow.pro/branding/serveflow_horizontal.png"
+    alt="ServeFlow Logo"
+    width="320"
+  />
 </p>
 
 <p align="center">
