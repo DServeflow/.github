@@ -2,7 +2,7 @@
 
 <p align="center">
   <img
-    src="https://serveflow.pro/branding/serveflow_horizontal.png"
+    src="https://serveflow.pro/branding/logo/serveflow_horizontal.png"
     alt="ServeFlow Logo"
     width="320"
   />
